@@ -1,8 +1,11 @@
 # Nusa Stats — Indonesia in Numbers
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![make.fun entry](https://img.shields.io/badge/entry-make.fun-0e6b6b)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun competition](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![make.fun rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/Tenguu0/best-national-statistics-site/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![make.fun reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/Tenguu0/best-national-statistics-site/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+Built for the [make.fun](https://make.fun/bounty/best-national-statistics-site-20261126-0539) "Best National Statistics Site" bounty — see the [competition page](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) and the [leaderboard](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539).
 
 An independent, original national statistics site for **Indonesia** — static files, no build step, no network requests, works fully offline on desktop and phone.
 
